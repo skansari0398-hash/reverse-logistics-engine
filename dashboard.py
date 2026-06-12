@@ -33,7 +33,7 @@ if st.button("Calculate Return Strategy", type="primary"):
     # 4. Talk to our FastAPI Backend
     try:
         # We send the data to the exact URL we tested earlier
-        response = requests.post("https://reverse-logistics-engine.onrender.com", json=payload)
+        response = requests.post("https://reverse-logistics-engine.onrender.com/calculate-return", json=payload)
         
         if response.status_code == 200:
             result = response.json()
